@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Chicken Shawarma Wrap",
+    "description": "Juicy grilled chicken wrapped in warm pita with fresh veggies and special sauce",
+    "price": 2500,
+    "category": "shawarma",
+    "image": "https://images.unsplash.com/photo-1611107517117-e5f1b0c898bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaGF3YXJtYSUyMHdyYXAlMjBwbGF0ZXxlbnwxfHx8fDE3NzQ0MjM3NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": true,
+    "available": true
+  },
+  {
+    "name": "Avocado Toast Special",
+    "description": "Freshly toasted artisan bread topped with smashed avocado, eggs, and seasonings",
+    "price": 1800,
+    "category": "breakfast",
+    "image": "https://images.unsplash.com/photo-1609158087148-3bae840bcfda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicmVha2Zhc3QlMjB0b2FzdCUyMGF2b2NhZG98ZW58MXx8fHwxNzc0Mzg1Mjc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": true,
+    "available": true
+  },
+  {
+    "name": "Crispy Golden Fries",
+    "description": "Perfectly seasoned and crispy french fries, served hot and fresh",
+    "price": 1200,
+    "category": "fries",
+    "image": "https://images.unsplash.com/photo-1599211469310-9b0b50a2955a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVuY2glMjBmcmllcyUyMGNyaXNweXxlbnwxfHx8fDE3NzQzOTk0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Rainbow Ice Cream",
+    "description": "Creamy soft-serve ice cream in multiple flavors, perfect for any time",
+    "price": 1500,
+    "category": "ice-cream",
+    "image": "https://images.unsplash.com/photo-1664918642014-48f578e81c2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpY2UlMjBjcmVhbSUyMGNvbmUlMjBjb2xvcmZ1bHxlbnwxfHx8fDE3NzQ0MjM3Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": true,
+    "available": true
+  },
+  {
+    "name": "Latte Art Coffee",
+    "description": "Expertly crafted latte with beautiful art, made from premium coffee beans",
+    "price": 1600,
+    "category": "drinks",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBsYXR0ZSUyMGFydHxlbnwxfHx8fDE3NzQzNDAyMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Berry Smoothie Bowl",
+    "description": "Refreshing blend of fresh fruits and yogurt, topped with granola and berries",
+    "price": 2200,
+    "category": "drinks",
+    "image": "https://images.unsplash.com/photo-1656582117142-ce539fec964f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcnVpdCUyMHNtb290aGllJTIwYm93bHxlbnwxfHx8fDE3NzQzMDY1Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": true,
+    "available": true
+  },
+  {
+    "name": "Beef Shawarma",
+    "description": "Tender beef strips with fresh vegetables and tahini sauce in pita bread",
+    "price": 2800,
+    "category": "shawarma",
+    "image": "https://images.unsplash.com/photo-1611107517117-e5f1b0c898bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzaGF3YXJtYSUyMHdyYXAlMjBwbGF0ZXxlbnwxfHx8fDE3NzQ0MjM3NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Classic Burger",
+    "description": "Juicy beef patty with fresh lettuce, tomatoes, cheese, and our special sauce",
+    "price": 3200,
+    "category": "burgers",
+    "image": "https://images.unsplash.com/photo-1656439659132-24c68e36b553?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXJnZXIlMjBmYXN0JTIwZm9vZHxlbnwxfHx8fDE3NzQzMTYyMjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": true,
+    "available": true
+  },
+  {
+    "name": "Loaded Cheese Fries",
+    "description": "Crispy fries loaded with melted cheese, bacon bits, and sour cream",
+    "price": 1800,
+    "category": "fries",
+    "image": "https://images.unsplash.com/photo-1599211469310-9b0b50a2955a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmcmVuY2glMjBmcmllcyUyMGNyaXNweXxlbnwxfHx8fDE3NzQzOTk0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Pancake Stack",
+    "description": "Fluffy pancakes stacked high with maple syrup, butter, and fresh berries",
+    "price": 2000,
+    "category": "breakfast",
+    "image": "https://images.unsplash.com/photo-1609158087148-3bae840bcfda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicmVha2Zhc3QlMjB0b2FzdCUyMGF2b2NhZG98ZW58MXx8fHwxNzc0Mzg1Mjc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Chocolate Ice Cream Sundae",
+    "description": "Rich chocolate ice cream with hot fudge, whipped cream, and cherry on top",
+    "price": 1700,
+    "category": "ice-cream",
+    "image": "https://images.unsplash.com/photo-1664918642014-48f578e81c2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpY2UlMjBjcmVhbSUyMGNvbmUlMjBjb2xvcmZ1bHxlbnwxfHx8fDE3NzQ0MjM3Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  },
+  {
+    "name": "Iced Cappuccino",
+    "description": "Refreshing iced version of our classic cappuccino, perfect for warm days",
+    "price": 1400,
+    "category": "drinks",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBsYXR0ZSUyMGFydHxlbnwxfHx8fDE3NzQzNDAyMzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "popular": false,
+    "available": true
+  }
+]
